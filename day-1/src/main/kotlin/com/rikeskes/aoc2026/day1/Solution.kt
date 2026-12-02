@@ -1,4 +1,4 @@
-package com.rikeskes.aoc2026
+package com.rikeskes.aoc2026.day1
 
 fun main() {
     val input = readLines("input.txt")

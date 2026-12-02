@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="Day-1:Run" type="JetRunConfigurationType">
-    <option name="MAIN_CLASS_NAME" value="com.rikeskes.aoc2026.SolutionKt" />
+    <option name="MAIN_CLASS_NAME" value="com.rikeskes.aoc2026.day1.SolutionKt" />
     <module name="aoc-2026.day-1.main" />
     <shortenClasspath name="NONE" />
     <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/day-1" />
