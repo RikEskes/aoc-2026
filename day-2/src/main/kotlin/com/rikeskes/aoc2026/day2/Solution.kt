@@ -6,7 +6,7 @@ val startingPoint = waypoints.first()
 fun main() {
     val input = readCharacters("input.txt")
 
-    val output =
+    val travelDistance =
         input
             .mapIndexed { index, waypoint ->
                 val previousWaypoint =
@@ -17,7 +17,35 @@ fun main() {
                 distanceToNextWaypoint(previousWaypoint, waypoint)
             }.sum()
 
-    println(output)
+    println("Day 2: ")
+    println("-".repeat(25))
+    println("Part 1")
+    println(travelDistance)
+
+    val rearrangedInput =
+        input
+            // Since we start at a red waypoint, sorting by index works
+            .sortedByDescending {
+                when (waypoints.indexOf(it)) {
+                    0 -> 6
+                    else -> waypoints.indexOf(it)
+                }
+            }
+
+    val maxDistance =
+        rearrangedInput
+            .mapIndexed { index, waypoint ->
+                val previousWaypoint =
+                    when (index == 0) {
+                        true -> startingPoint
+                        false -> rearrangedInput[index - 1]
+                    }
+                distanceToNextWaypoint(previousWaypoint, waypoint)
+            }.sum()
+
+    println("-".repeat(25))
+    println("Part 2")
+    println(maxDistance)
 }
 
 private fun distanceToNextWaypoint(
