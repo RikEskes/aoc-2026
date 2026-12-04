@@ -1,7 +1,7 @@
-package com.rikeskes.aoc2026.day1
+package com.rikeskes.aoc2026
 
 fun main() {
-    val input = readLines("input.txt")
+    val input = readLines("inputs/day1.txt")
     val valuesWithCount =
         input
             .groupingBy { it }

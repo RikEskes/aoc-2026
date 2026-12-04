@@ -1,10 +1,10 @@
-package com.rikeskes.aoc2026.day2
+package com.rikeskes.aoc2026
 
 val waypoints = listOf("r", "o", "y", "g", "b", "v")
 val startingPoint = waypoints.first()
 
 fun main() {
-    val input = readCharacters("input.txt")
+    val input = readCharacters("inputs/day2.txt")
 
     val travelDistance =
         input
