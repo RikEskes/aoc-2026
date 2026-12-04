@@ -32,7 +32,7 @@ fun main() {
 
 private fun List<Int>.multiply() = reduce { acc, element -> acc * element }
 
-fun readLines(fileName: String): List<String> =
+private fun readLines(fileName: String): List<String> =
     object {}
         .javaClass
         .classLoader

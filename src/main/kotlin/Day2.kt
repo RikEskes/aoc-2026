@@ -62,7 +62,7 @@ private fun distanceToNextWaypoint(
     return distance
 }
 
-fun readCharacters(fileName: String): List<String> =
+private fun readCharacters(fileName: String): List<String> =
     object {}
         .javaClass
         .classLoader
