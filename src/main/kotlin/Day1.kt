@@ -1,5 +1,7 @@
 package com.rikeskes.aoc2026
 
+import com.rikeskes.aoc2026.input.readLines
+
 fun main() {
     val input = readLines("inputs/day1.txt")
     val valuesWithCount =
@@ -32,11 +34,3 @@ fun main() {
 
 private fun List<Int>.multiply() = reduce { acc, element -> acc * element }
 
-private fun readLines(fileName: String): List<String> =
-    object {}
-        .javaClass
-        .classLoader
-        .getResourceAsStream(fileName)
-        ?.bufferedReader()
-        ?.readLines()
-        ?: emptyList()
