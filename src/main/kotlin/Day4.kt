@@ -5,12 +5,18 @@ import com.rikeskes.aoc2026.input.readLines
 fun main() {
     val input = readLines("inputs/day4.txt")
 
-    val instructions = input.sumOf(::minimumInstructionCount)
+    val separatedInstructions = input.sumOf(::minimumInstructionCount)
 
     println("Day 4: ")
     println("-".repeat(25))
     println("Part 1")
-    println(instructions)
+    println(separatedInstructions)
+
+    val combinedInstructions = input.joinToString("").let(::minimumInstructionCount)
+
+    println("-".repeat(25))
+    println("Part 2")
+    println(combinedInstructions)
 }
 
 /**
