@@ -19,11 +19,6 @@ fun main() {
     println(combinedInstructions)
 }
 
-/**
- * 1136 = too low
- * 16878 = too high
- * 3984 = too low
- */
 private fun minimumInstructionCount(barcode: String): Int = (1..barcode.length).first { chunkSize ->
     hasRepeatedPattern(barcode, chunkSize)
 }
